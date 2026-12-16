@@ -1,7 +1,7 @@
 import streamlit as st
 import joblib
 
-@st.cache(allow_output_mutation=True)
+@st.cache_resource
 def load_models():
     pipe = joblib.load("model_pipeline.joblib")
     le   = joblib.load("label_encoder.joblib")
